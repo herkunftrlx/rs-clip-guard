@@ -1,0 +1,5 @@
+/target
+/clip-guard.exe
+/.cargo/config.toml
+/rust-toolchain.toml
+*.tmp
